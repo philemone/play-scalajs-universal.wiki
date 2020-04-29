@@ -10,7 +10,7 @@ Created framework division is an important part of this project. So we've got fi
 
 * two client applications,
 * server,
-* clients co-shared module,
+* [clients co-shared module](https://github.com/Filemon279/play-scalajs-universal/wiki/Clients-shared-project),
 * [client/server co-shared module](https://github.com/Filemon279/play-scalajs-universal/wiki/Server---Client-shared). 
 
 One of the main goals was to provide functionalities for application with possibility to disable it without other parts infraction. 
